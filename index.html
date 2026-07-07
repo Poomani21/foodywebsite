@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Maison Olive — a modern Mediterranean restaurant serving seasonal dishes crafted by Chef Antoine Laurent." />
+  <title>Maison Olive — Modern Mediterranean Restaurant</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="brand">
+        <span class="brand-mark">M</span>
+        <span class="brand-name">Maison<em>Olive</em></span>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#menu">Menu</a>
+        <a href="#chef">Chef</a>
+        <a href="#contact">Contact</a>
+        <a href="#contact" class="btn btn-outline btn-sm">Reserve</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="home" class="hero">
+    <div class="hero-overlay"></div>
+    <div class="container hero-inner">
+      <p class="eyebrow">Est. 2009 · Mediterranean Kitchen</p>
+      <h1 class="hero-title">Where every plate<br/><em>tells a story.</em></h1>
+      <p class="hero-sub">Seasonal ingredients, slow craftsmanship, and warm hospitality — served in the heart of the city.</p>
+      <div class="hero-cta">
+        <a href="#menu" class="btn btn-primary">Explore Menu</a>
+        <a href="#contact" class="btn btn-ghost">Book a Table →</a>
+      </div>
+    </div>
+    <a href="#menu" class="scroll-hint" aria-label="Scroll down">
+      <span></span>
+    </a>
+  </section>
+
+  <!-- ABOUT STRIP -->
+  <section class="strip">
+    <div class="container strip-grid">
+      <div class="strip-item"><h3>15+</h3><p>Years of Craft</p></div>
+      <div class="strip-item"><h3>40+</h3><p>Seasonal Dishes</p></div>
+      <div class="strip-item"><h3>1</h3><p>Michelin Recommendation</p></div>
+      <div class="strip-item"><h3>100%</h3><p>Locally Sourced</p></div>
+    </div>
+  </section>
+
+  <!-- MENU -->
+  <section id="menu" class="section">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow dark">Our Menu</p>
+        <h2>Handcrafted with intention.</h2>
+        <p class="section-sub">A curated selection of dishes rotating with the season. Ask your server about tonight's specials.</p>
+      </div>
+
+      <div class="tabs" role="tablist">
+        <button class="tab active" data-cat="starters">Starters</button>
+        <button class="tab" data-cat="mains">Mains</button>
+        <button class="tab" data-cat="desserts">Desserts</button>
+        <button class="tab" data-cat="drinks">Drinks</button>
+      </div>
+
+      <!-- Starters -->
+      <div class="menu-grid active" data-panel="starters">
+        <article class="dish">
+          <div class="dish-head"><h4>Burrata & Heirloom Tomato</h4><span class="price">$16</span></div>
+          <p>Creamy burrata, basil oil, aged balsamic, sourdough crostini.</p>
+          <span class="tag">Vegetarian</span>
+        </article>
+        <article class="dish">
+          <div class="dish-head"><h4>Charred Octopus</h4><span class="price">$22</span></div>
+          <p>Smoked paprika, fingerling potatoes, lemon aioli, parsley.</p>
+          <span class="tag">Chef's Pick</span>
+        </article>
+        <article class="dish">
+          <div class="dish-head"><h4>Roasted Beet Carpaccio</h4><span class="price">$14</span></div>
+          <p>Whipped goat cheese, pistachio crumble, orange zest.</p>
+          <span class="tag">Gluten Free</span>
+        </article>
+        <article class="dish">
+          <div class="dish-head"><h4>Tuna Tartare</h4><span class="price">$19</span></div>
+          <p>Yellowfin tuna, avocado, sesame, yuzu ponzu, taro chips.</p>
+          <span class="tag">Signature</span>
+        </article>
+      </div>
+
+      <!-- Mains -->
+      <div class="menu-grid" data-panel="mains">
+        <article class="dish">
+          <div class="dish-head"><h4>Wagyu Ribeye</h4><span class="price">$58</span></div>
+          <p>10oz A5 wagyu, truffle butter, roasted marrow, seasonal greens.</p>
+          <span class="tag">Signature</span>
+        </article>
+        <article class="dish">
+          <div class="dish-head"><h4>Saffron Seafood Risotto</h4><span class="price">$34</span></div>
+          <p>Carnaroli rice, prawns, mussels, scallops, saffron broth.</p>
+          <span class="tag">Chef's Pick</span>
+        </article>
+        <article class="dish">
+          <div class="dish-head"><h4>Herb Roasted Lamb</h4><span class="price">$42</span></div>
+          <p>Rosemary jus, confit garlic, heirloom carrots, olive tapenade.</p>
+          <span class="tag">Gluten Free</span>
+        </article>
+        <article class="dish">
+          <div class="dish-head"><h4>Wild Mushroom Pappardelle</h4><span class="price">$26</span></div>
+          <p>Hand-cut pasta, porcini cream, parmigiano, black truffle shavings.</p>
+          <span class="tag">Vegetarian</span>
+        </article>
+      </div>
+
+      <!-- Desserts -->
+      <div class="menu-grid" data-panel="desserts">
+        <article class="dish">
+          <div class="dish-head"><h4>Dark Chocolate Fondant</h4><span class="price">$12</span></div>
+          <p>Molten 70% cocoa, vanilla bean ice cream, sea salt.</p>
+          <span class="tag">Warm</span>
+        </article>
+        <article class="dish">
+          <div class="dish-head"><h4>Lemon Olive Oil Cake</h4><span class="price">$11</span></div>
+          <p>Candied lemon, mascarpone cream, thyme honey.</p>
+          <span class="tag">Signature</span>
+        </article>
+        <article class="dish">
+          <div class="dish-head"><h4>Pistachio Tiramisu</h4><span class="price">$13</span></div>
+          <p>Espresso soaked ladyfingers, pistachio mascarpone, cocoa dust.</p>
+          <span class="tag">Chef's Pick</span>
+        </article>
+        <article class="dish">
+          <div class="dish-head"><h4>Seasonal Fruit Sorbet</h4><span class="price">$9</span></div>
+          <p>Three scoops of house-churned sorbet, fresh mint.</p>
+          <span class="tag">Vegan</span>
+        </article>
+      </div>
+
+      <!-- Drinks -->
+      <div class="menu-grid" data-panel="drinks">
+        <article class="dish">
+          <div class="dish-head"><h4>Olive Grove Martini</h4><span class="price">$16</span></div>
+          <p>Gin, dry vermouth, castelvetrano brine, rosemary mist.</p>
+          <span class="tag">Signature</span>
+        </article>
+        <article class="dish">
+          <div class="dish-head"><h4>Barolo, Piedmont</h4><span class="price">$22 / glass</span></div>
+          <p>Full-bodied, notes of cherry, leather, and tobacco.</p>
+          <span class="tag">Red Wine</span>
+        </article>
+        <article class="dish">
+          <div class="dish-head"><h4>Amalfi Spritz</h4><span class="price">$14</span></div>
+          <p>Limoncello, prosecco, soda, basil leaf.</p>
+          <span class="tag">Refreshing</span>
+        </article>
+        <article class="dish">
+          <div class="dish-head"><h4>House Cold Brew</h4><span class="price">$6</span></div>
+          <p>24-hour steeped single-origin Ethiopian beans.</p>
+          <span class="tag">Non-Alcoholic</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHEF -->
+  <section id="chef" class="section chef">
+    <div class="container chef-grid">
+      <div class="chef-photo">
+        <div class="photo-frame">
+          <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?auto=format&fit=crop&w=900&q=80" alt="Chef Antoine Laurent" loading="lazy" />
+          <div class="photo-badge">Head Chef</div>
+        </div>
+      </div>
+      <div class="chef-content">
+        <p class="eyebrow dark">Meet the Chef</p>
+        <h2>Antoine Laurent</h2>
+        <p class="chef-lead">A quiet obsession with ingredients — and the patience to let them shine.</p>
+        <p>Trained in Lyon and seasoned across kitchens in Barcelona, Copenhagen, and New York, Chef Antoine brings over two decades of European finesse to Maison Olive. Every dish is a dialogue between tradition and instinct.</p>
+        <div class="chef-quote">
+          <span>"</span>
+          <p>Cooking is not about complication. It's about respect — for the farmer, for the fire, and for the guest.</p>
+        </div>
+        <div class="chef-meta">
+          <div><h5>20+</h5><span>Years cooking</span></div>
+          <div><h5>3</h5><span>Countries</span></div>
+          <div><h5>1★</h5><span>Michelin recommended</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section contact">
+    <div class="container contact-grid">
+      <div class="contact-info">
+        <p class="eyebrow">Visit Us</p>
+        <h2>Let's set your table.</h2>
+        <p class="section-sub light">Reservations recommended. Walk-ins welcome at the bar.</p>
+
+        <ul class="info-list">
+          <li><strong>Address</strong><span>24 Rue de l'Olivier, Downtown District</span></li>
+          <li><strong>Hours</strong><span>Tue – Sun · 5:30 PM – 11:00 PM</span></li>
+          <li><strong>Phone</strong><span>+1 (555) 018 · 2049</span></li>
+          <li><strong>Email</strong><span>hello@maisonolive.com</span></li>
+        </ul>
+
+        <div class="socials">
+          <a href="#" aria-label="Instagram">IG</a>
+          <a href="#" aria-label="Facebook">FB</a>
+          <a href="#" aria-label="Twitter">TW</a>
+        </div>
+      </div>
+
+      <form class="contact-form" id="contactForm" novalidate>
+        <h3>Reserve a table</h3>
+        <div class="field">
+          <label for="name">Full name</label>
+          <input type="text" id="name" required placeholder="Your name" />
+        </div>
+        <div class="row">
+          <div class="field">
+            <label for="date">Date</label>
+            <input type="date" id="date" required />
+          </div>
+          <div class="field">
+            <label for="guests">Guests</label>
+            <select id="guests">
+              <option>2 people</option><option>3 people</option>
+              <option>4 people</option><option>5 people</option>
+              <option>6+ people</option>
+            </select>
+          </div>
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input type="email" id="email" required placeholder="you@example.com" />
+        </div>
+        <div class="field">
+          <label for="notes">Notes</label>
+          <textarea id="notes" rows="3" placeholder="Allergies, occasion, seating..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block">Request Reservation</button>
+        <p class="form-msg" id="formMsg"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Maison Olive. Crafted with care.</p>
+      <p class="small">Designed for lovers of good food.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
